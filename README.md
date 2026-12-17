@@ -34,7 +34,7 @@ These are the boards associated with the ports in this repository. Check the exa
 | Port | Board reference | Notes |
 |---|---|---|
 | Original CYD | [ESP32 Dev Board with 2.8-inch 240×320 TFT touchscreen – Techtonics](https://techtonics.in/product/esp32-dev-board-wifi-bluetooth-with-2-8-inch-240x320-display-tft-touchscreen-cyd/) | Original ESP32 CYD. The listing identifies the ESP32-2432S028, ILI9341 display and resistive touch. |
-| Upgraded CYD | [ESP32-S3 LCD]([https://store.electrobot.co.in/product/ESPS3LCD](https://www.amazon.in/Electrobot-ESP32-S3-Capacitive-dashboards-programming/dp/B0HL63TN9V)) | ESP32-S3 upgraded CYD/display board. Verify the exact display and touch-controller revision against your board before using this port. |
+| Upgraded CYD | [ESP32-S3 LCD](https://store.electrobot.co.in/product/ESPS3LCD](https://www.amazon.in/Electrobot-ESP32-S3-Capacitive-dashboards-programming/dp/B0HL63TN9V) | ESP32-S3 upgraded CYD/display board. Verify the exact display and touch-controller revision against your board before using this port. |
 
 The repository also includes a separate setup header for each supported display configuration:
 
