@@ -6,6 +6,14 @@ This repository brings the firmware packages, display-specific setup files, requ
 
 > **Please read the installation instructions and check your exact display/board variant before flashing.** CYD boards are sold in multiple hardware revisions, and similar-looking boards may use different display controllers or pin mappings.
 
+## Original project
+
+Sulphon is the original project. You can find the original project/video here:
+
+**[Watch the original Sulphon project on YouTube](https://www.youtube.com/watch?v=HP5z3k2qHfk)**
+
+**Credit and role clarification:** I am not the creator or original developer of Sulphon. I am simply a porter. My work here is focused on adapting/porting Sulphon to the supported display boards and providing the corresponding setup files and installation resources. The original project and its creator deserve the credit for the original idea and project.
+
 ## Supported ports in this repository
 
 | Port | Package | Intended hardware |
@@ -84,7 +92,7 @@ Reconfirm the exact board revision and port. Uploading successfully does not by 
 
 ## Credits and project status
 
-Sulphon is the upstream project. This repository collects community port builds and supporting configuration files for the hardware variants listed above. It is not a claim that every board revision is supported or that these ports are official upstream releases.
+This repository contains community ports and supporting configuration files. It is not the original Sulphon project, and these ports should not be mistaken for official upstream releases.
 
 Please retain the original project credits and consult the upstream project for its authorship, licence, and any usage conditions. Check the licence terms before redistributing modified firmware or bundled third-party libraries.
 
