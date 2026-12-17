@@ -14,6 +14,12 @@ Sulphon is the original project. You can find the original project/video here:
 
 **Credit and role clarification:** I am not the creator or original developer of Sulphon. I am simply a porter. My work here is focused on adapting/porting Sulphon to the supported display boards and providing the corresponding setup files and installation resources. The original project and its creator deserve the credit for the original idea and project.
 
+## My port in action
+
+Here is a short video showing how the Sulphon port looks and runs:
+
+**[Watch my Sulphon port demonstration on YouTube Shorts](https://www.youtube.com/shorts/Ci7vNjSYrr0)**
+
 ## Supported ports in this repository
 
 | Port | Package | Intended hardware |
