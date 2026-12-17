@@ -24,8 +24,17 @@ Here is a short video showing how the Sulphon port looks and runs:
 
 | Port | Package | Intended hardware |
 |---|---|---|
-| Original CYD | [Sulphon_for_original_CYD.rar](<main%20firmware%20files/Sulphon_for_original_CYD.rar>) | Original CYD board |
-| ESP32-S3 display | [Sulphon_for_S3_display.rar](<main%20firmware%20files/Sulphon_for_S3_display.rar>) | ESP32-S3 display board |
+| Original CYD | [Sulphon_for_original_CYD.rar](<main%20firmware%20files/Sulphon_for_original_CYD.rar>) | Original ESP32 CYD board |
+| ESP32-S3 display | [Sulphon_for_S3_display.rar](<main%20firmware%20files/Sulphon_for_S3_display.rar>) | ESP32-S3 upgraded CYD/display board |
+
+### Hardware references
+
+These are the boards associated with the ports in this repository. Check the exact model and hardware revision before purchasing or flashing; similarly named display boards are not necessarily interchangeable.
+
+| Port | Board reference | Notes |
+|---|---|---|
+| Original CYD | [ESP32 Dev Board with 2.8-inch 240×320 TFT touchscreen – Techtonics](https://techtonics.in/product/esp32-dev-board-wifi-bluetooth-with-2-8-inch-240x320-display-tft-touchscreen-cyd/) | Original ESP32 CYD. The listing identifies the ESP32-2432S028, ILI9341 display and resistive touch. |
+| Upgraded CYD | [ESP32-S3 LCD – Electrobot](https://store.electrobot.co.in/product/ESPS3LCD) | ESP32-S3 upgraded CYD/display board. Verify the exact display and touch-controller revision against your board before using this port. |
 
 The repository also includes a separate setup header for each supported display configuration:
 
