@@ -1,0 +1,43 @@
+name: Remove old public Android build artifacts
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - '.github/workflows/cleanup-public-android.yml'
+
+permissions:
+  actions: write
+  contents: write
+
+jobs:
+  cleanup:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Remove old Android APK artifact and build runs
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPOSITORY: ${{ github.repository }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          gh api --paginate "repos/$REPOSITORY/actions/artifacts" --jq '.artifacts[]? | select(.name == "sulphon-android-debug-apk") | .id' |
+            while read -r id; do
+              [ -z "$id" ] || gh api --method DELETE "repos/$REPOSITORY/actions/artifacts/$id"
+            done
+          gh api --paginate "repos/$REPOSITORY/actions/runs" --jq '.workflow_runs[]? | select(.workflow_id == 471307156) | .id' |
+            while read -r id; do
+              [ -z "$id" ] || gh api --method DELETE "repos/$REPOSITORY/actions/runs/$id"
+            done
+
+      - name: Remove this temporary cleanup workflow
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPOSITORY: ${{ github.repository }}
+        shell: bash
+        run: |
+          sha=$(gh api "repos/$REPOSITORY/contents/.github/workflows/cleanup-public-android.yml" --jq .sha)
+          gh api --method DELETE "repos/$REPOSITORY/contents/.github/workflows/cleanup-public-android.yml" \
+            -f message="Remove temporary Android artifact cleanup workflow" \
+            -f sha="$sha"
